@@ -35,7 +35,7 @@ Open any notebook in `notebooks/`, click "Open in Colab", then Runtime -> Run al
 
 ## About
 
-- **Group Members**: [Treasure Uzondu, Samuel Wu, Lily Deller, Kameron Morris, Zoe Melton, and Paul Cervellero.]
+- **Group Members**: [Treasure Uzondu, Samuel Wu, Lily Deller, Kameron Morris, Zoe Melton.]
 - **Worked on for a MATH 344L project at the University of South Carolina, Fall 2026.**
 
 ## Use of AI tools
