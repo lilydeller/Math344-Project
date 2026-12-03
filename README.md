@@ -1,8 +1,8 @@
 # Predicting Movie Ratings with Low-Rank Matrices
 
 ![Test error of every model we built](figures/hero.png)
-**[Our best model predicts hidden ratings to within 0.928 stars (RMSE), about 2.72% better than the best baseline of 0.955. Additionally, without being told any genres, it discovered a
-"Sci-fi vs. Adventure" taste factor.]**
+
+**[Our best model predicts hidden ratings to within 0.928 stars (RMSE), about 2.72% better than the best baseline of 0.955. Additionally, without being told any genres, it discovered a "Sci-fi vs. Adventure" taste factor.]**
 
 ## The question
 
